@@ -18,5 +18,8 @@
   "toggleTask": "Toggle task",
   "settings.tasksDir": "Save tasks folder",
   "settings.save": "Save",
-  "settings.placeholder": "~/Documents/djawad-s-vault/01 Daily Notes"
+  "settings.placeholder": "~/Documents/djawad-s-vault/01 Daily Notes",
+  "welcome.title": "Welcome to Daily Tasks",
+  "welcome.message": "Choose where your daily .md task files should be saved. Each day starts fresh as YYYY-MM-DD.md.",
+  "welcome.save": "Save & Start"
 }

@@ -123,6 +123,7 @@ BarWidget {
 
     root.settingsOpen = false
     tasksFile.reload()
+    focusTimer.restart()
   }
 
   onPopupOpenChanged: {
@@ -185,7 +186,9 @@ BarWidget {
     interval: 30
     repeat: false
     onTriggered: {
-      if (root.popupOpen) taskInput.forceActiveFocus()
+      if (!root.popupOpen) return
+      if (!root.hasConfiguredDir || root.settingsOpen) tasksDirInput.forceActiveFocus()
+      else taskInput.forceActiveFocus()
     }
   }
 
@@ -237,6 +240,7 @@ BarWidget {
       Keys.onEscapePressed: root.close()
 
       RowLayout {
+        visible: root.hasConfiguredDir
         Layout.fillWidth: true
         spacing: Style.space(8)
 
@@ -275,6 +279,29 @@ BarWidget {
         spacing: Style.space(6)
 
         Text {
+          visible: !root.hasConfiguredDir
+          Layout.fillWidth: true
+          textFormat: Text.PlainText
+          text: strings.t("welcome.title")
+          color: Commons.Color.accent
+          font.family: Style.font.family
+          font.pixelSize: Style.font.subtitle
+          font.bold: true
+        }
+
+        Text {
+          visible: !root.hasConfiguredDir
+          Layout.fillWidth: true
+          wrapMode: Text.Wrap
+          textFormat: Text.PlainText
+          text: strings.t("welcome.message")
+          color: Commons.Color.popups.text
+          font.family: Style.font.family
+          font.pixelSize: Style.font.bodySmall
+        }
+
+        Text {
+          visible: root.hasConfiguredDir
           textFormat: Text.PlainText
           text: strings.t("settings.tasksDir")
           color: Commons.Color.popups.text
@@ -295,18 +322,20 @@ BarWidget {
           }
 
           Button {
-            text: strings.t("settings.save")
+            text: root.hasConfiguredDir ? strings.t("settings.save") : strings.t("welcome.save")
             enabled: tasksDirInput.text.trim().length > 0
             onClicked: root.saveTasksDir(tasksDirInput.text)
           }
         }
 
         PanelSeparator {
+          visible: root.hasConfiguredDir
           Layout.fillWidth: true
         }
       }
 
       RowLayout {
+        visible: root.hasConfiguredDir
         Layout.fillWidth: true
         spacing: Style.space(6)
 
@@ -332,11 +361,12 @@ BarWidget {
       }
 
       PanelSeparator {
+        visible: root.hasConfiguredDir
         Layout.fillWidth: true
       }
 
       Text {
-        visible: root.tasks.length === 0
+        visible: root.hasConfiguredDir && root.tasks.length === 0
         Layout.fillWidth: true
         Layout.topMargin: Style.space(6)
         Layout.bottomMargin: Style.space(6)
@@ -350,7 +380,7 @@ BarWidget {
 
       Flickable {
         id: listFlick
-        visible: root.tasks.length > 0
+        visible: root.hasConfiguredDir && root.tasks.length > 0
         Layout.fillWidth: true
         Layout.preferredHeight: Math.min(taskListCol.implicitHeight, Style.space(260))
         contentHeight: taskListCol.implicitHeight
@@ -421,6 +451,7 @@ BarWidget {
       }
 
       RowLayout {
+        visible: root.hasConfiguredDir
         Layout.fillWidth: true
         spacing: Style.space(8)
 
