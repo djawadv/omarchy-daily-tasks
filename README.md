@@ -1,4 +1,4 @@
-# Daily Tasks
+# Daymark
 
 A lightweight daily to-do list widget for the [Omarchy](https://omarchy.org) top bar. Add tasks, check them off, and keep every day's checklist saved as a clean Markdown file (`YYYY-MM-DD.md`) in your notes or Obsidian vault.
 
@@ -26,14 +26,14 @@ omarchy plugin add https://github.com/djawadv/omarchy-daily-tasks.git --enable
 
 ## First-Time Setup
 
-1. Click the **Daily Tasks** icon on your top bar.
+1. Click the **Daymark** icon on your top bar.
 2. You'll be greeted with a prompt to choose your daily tasks folder (default: `~/Documents/djawad-s-vault/01 Daily Notes`).
 3. Click **Save & Start** and begin adding tasks.
 
 Each day's tasks are stored as `<your-folder>/YYYY-MM-DD.md`:
 
 ```markdown
-# Daily Tasks — 2026-12-07
+# Daymark — 2026-12-07
 
 - [ ] Review pull requests
 - [x] Ship Daily Tasks widget

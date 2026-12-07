@@ -1,14 +1,14 @@
 {
-  "title": "Daily Tasks",
+  "title": "Daymark",
   "placeholder": "Add a task...",
   "add": "Add",
   "empty": "No tasks yet for today.",
   "clearCompleted": "Clear completed",
-  "tooltip.empty": "Daily Tasks — no tasks for today",
-  "tooltip.allDone": "Daily Tasks — all %1 tasks completed",
+  "tooltip.empty": "Daymark — no tasks for today",
+  "tooltip.allDone": "Daymark — all %1 tasks completed",
   "tooltip.remaining": {
-    "one": "Daily Tasks — %1 remaining",
-    "other": "Daily Tasks — %1 remaining"
+    "one": "Daymark — %1 remaining",
+    "other": "Daymark — %1 remaining"
   },
   "count.remaining": {
     "one": "%1 left",
@@ -19,7 +19,7 @@
   "settings.tasksDir": "Save tasks folder",
   "settings.save": "Save",
   "settings.placeholder": "~/Documents/djawad-s-vault/01 Daily Notes",
-  "welcome.title": "Welcome to Daily Tasks",
+  "welcome.title": "Welcome to Daymark",
   "welcome.message": "Choose where your daily .md task files should be saved. Each day starts fresh as YYYY-MM-DD.md.",
   "welcome.save": "Save & Start"
 }
