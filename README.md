@@ -8,10 +8,14 @@ An [Omarchy](https://omarchy.org) shell bar-widget plugin for daily to-do lists:
 
 ## Install (Single Command)
 
-Using Omarchy's built-in git plugin installer (prompts you for bar placement):
+Prompts you for **both** where on the bar to place the widget and where to save your daily `.md` task files:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/djawadv/omarchy-daily-tasks/main/install.sh)
+```
+
+Or install directly via Omarchy's git plugin manager (prompts for bar placement during install, and prompts for your save folder the first time you open the widget):
 
 ```bash
 omarchy plugin add https://github.com/djawadv/omarchy-daily-tasks.git --enable
 ```
-
-Then click the gear icon (`󰒓`) in the Daily Tasks popup to set your save folder (or run `~/.config/omarchy/plugins/d4c.daily-tasks/setup.sh` to configure both the save folder and bar section interactively in the terminal).

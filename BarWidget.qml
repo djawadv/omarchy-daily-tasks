@@ -24,6 +24,7 @@ BarWidget {
   property string pendingSaveContent: ""
 
   readonly property string homeDir: Quickshell.env("HOME") || "/home/d4c"
+  readonly property bool hasConfiguredDir: String(setting("tasksDir", "")).trim().length > 0
   readonly property string configuredDir: String(setting("tasksDir", "~/Documents/djawad-s-vault/01 Daily Notes"))
   readonly property string tasksDir: TaskModel.expandHome(configuredDir, homeDir)
   readonly property string tasksFilePath: tasksDir + "/" + currentDateKey + ".md"
@@ -127,6 +128,10 @@ BarWidget {
   onPopupOpenChanged: {
     if (popupOpen) {
       checkDayRollover()
+      if (!hasConfiguredDir) {
+        settingsOpen = true
+        tasksDirInput.text = root.configuredDir
+      }
       focusTimer.restart()
     }
   }
