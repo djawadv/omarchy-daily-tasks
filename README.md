@@ -6,7 +6,9 @@ A lightweight daily to-do list widget for the [Omarchy](https://omarchy.org) top
 
 | Top Bar (Idle) | Top Bar (Active) |
 | --- | --- |
-| ![Daily Tasks bar widget idle](assets/bar-idle.png) | ![Daily Tasks bar widget active](assets/bar-active.png) |
+| ![Daymark bar widget idle](assets/bar-idle.png) | ![Daymark bar widget active](assets/bar-active.png) |
+
+![Daymark popup](assets/popup.png)
 
 ## Features
 
