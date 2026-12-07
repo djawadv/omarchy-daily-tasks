@@ -1,0 +1,22 @@
+{
+  "title": "Daily Tasks",
+  "placeholder": "Add a task...",
+  "add": "Add",
+  "empty": "No tasks yet for today.",
+  "clearCompleted": "Clear completed",
+  "tooltip.empty": "Daily Tasks — no tasks for today",
+  "tooltip.allDone": "Daily Tasks — all %1 tasks completed",
+  "tooltip.remaining": {
+    "one": "Daily Tasks — %1 remaining",
+    "other": "Daily Tasks — %1 remaining"
+  },
+  "count.remaining": {
+    "one": "%1 left",
+    "other": "%1 left"
+  },
+  "deleteTask": "Delete task",
+  "toggleTask": "Toggle task",
+  "settings.tasksDir": "Save tasks folder",
+  "settings.save": "Save",
+  "settings.placeholder": "~/Documents/djawad-s-vault/01 Daily Notes"
+}

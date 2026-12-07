@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "d4c.daily-tasks",
+  "name": "Daily Tasks",
+  "version": "1.0.0",
+  "author": "d4c",
+  "description": "Daily checklist in the top bar that resets each day and saves tasks as Markdown in your vaults repo",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Daily Tasks",
+    "description": "Daily to-do list saved as Markdown",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
